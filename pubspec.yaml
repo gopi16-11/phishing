@@ -1,0 +1,45 @@
+name: phishing_detector
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^8.1.0
+  flutter_tts: ^4.2.5
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+  share_plus: ^13.1.0
+  fl_chart: ^0.70.0 # Updated for stability
+  mobile_scanner: ^6.0.0 # Version check for AGP compatibility
+  flutter_local_notifications: ^21.0.0
+  cupertino_icons: ^1.0.8
+  app_links: ^6.3.2 # Modern replacement for uni_links
+  url_launcher: ^6.3.0
+  telephony: ^0.2.0 # Use only this one!
+  pdf: ^3.10.10
+  path_provider: ^2.1.2
+  uni_links: ^0.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+# Icon Configuration
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/icon.png
